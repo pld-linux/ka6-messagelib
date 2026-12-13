@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.29.0
 %define		qtver		5.15.2
 %define		kaname		messagelib
 Summary:	Message library
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	dae265501f5e3c0f2ba70f96ba04209e
+# Source0-md5:	80e927e034c59624103743bd54e6d058
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel
 BuildRequires:	Qt6Core-devel >= %{qtver}
@@ -143,20 +143,20 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(644,root,root,755)
-%{_libdir}/libKPim6MessageComposer.so.*.*
-%ghost %{_libdir}/libKPim6MessageComposer.so.6
-%{_libdir}/libKPim6MessageCore.so.*.*
-%ghost %{_libdir}/libKPim6MessageCore.so.6
-%{_libdir}/libKPim6MessageList.so.*.*
-%ghost %{_libdir}/libKPim6MessageList.so.6
-%{_libdir}/libKPim6MessageViewer.so.*.*
-%ghost %{_libdir}/libKPim6MessageViewer.so.6
-%{_libdir}/libKPim6MimeTreeParser.so.*.*
-%ghost %{_libdir}/libKPim6MimeTreeParser.so.6
-%{_libdir}/libKPim6TemplateParser.so.*.*
-%ghost %{_libdir}/libKPim6TemplateParser.so.6
-%{_libdir}/libKPim6WebEngineViewer.so.*.*
-%ghost %{_libdir}/libKPim6WebEngineViewer.so.6
+%{_libdir}/libKPim6MessageComposer.so.*.*.*
+%ghost %{_libdir}/libKPim6MessageComposer.so.6.9
+%{_libdir}/libKPim6MessageCore.so.*.*.*
+%ghost %{_libdir}/libKPim6MessageCore.so.6.9
+%{_libdir}/libKPim6MessageList.so.*.*.*
+%ghost %{_libdir}/libKPim6MessageList.so.6.9
+%{_libdir}/libKPim6MessageViewer.so.*.*.*
+%ghost %{_libdir}/libKPim6MessageViewer.so.6.9
+%{_libdir}/libKPim6MimeTreeParser.so.*.*.*
+%ghost %{_libdir}/libKPim6MimeTreeParser.so.6.9
+%{_libdir}/libKPim6TemplateParser.so.*.*.*
+%ghost %{_libdir}/libKPim6TemplateParser.so.6.9
+%{_libdir}/libKPim6WebEngineViewer.so.*.*.*
+%ghost %{_libdir}/libKPim6WebEngineViewer.so.6.9
 %dir %{_libdir}/qt6/plugins/pim6/messageviewer/headerstyle
 %{_libdir}/qt6/plugins/pim6/messageviewer/headerstyle/messageviewer_defaultgrantleeheaderstyleplugin.so
 %dir %{_libdir}/qt6/plugins/pim6/messageviewer/kf6
